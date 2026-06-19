@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safety Survey Report — See Hua Daily News Sdn Bhd, Kuching</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+  :root {
+    --ink:        #1c1a2e;
+    --ink-mid:    #3d3b55;
+    --ink-light:  #7a789a;
+    --paper:      #f7f6f2;
+    --white:      #ffffff;
+    --accent:     #4a2080;
+    --accent-2:   #8f5fcf;
+    --accent-3:   #c4a0f0;
+    --high:       #b91c1c;
+    --high-bg:    #fef2f2;
+    --med:        #b45309;
+    --med-bg:     #fff7ed;
+    --low:        #166534;
+    --low-bg:     #f0fdf4;
+    --rule:       #dddbe8;
+    --rule-light: #eeecf5;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* ── HERO ─────────────────────────────────────────── */
+  .hero {
+    background: var(--accent);
+    color: #fff;
+    padding: 64px 40px 56px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 420px; height: 420px;
+    background: radial-gradient(circle, rgba(200,160,255,.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-inner { max-width: 920px; margin: 0 auto; position: relative; z-index: 1; }
+  .hero-badge {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--accent-3);
+    border: 1px solid rgba(196,160,240,.35);
+    padding: 4px 13px;
+    border-radius: 2px;
+    margin-bottom: 28px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 56px);
+    font-weight: 900;
+    line-height: 1.08;
+    margin-bottom: 16px;
+    letter-spacing: -.02em;
+  }
+  .hero h1 em { font-style: normal; color: var(--accent-3); }
+  .hero-sub {
+    font-size: 15.5px;
+    color: rgba(255,255,255,.72);
+    max-width: 580px;
+    line-height: 1.6;
+  }
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid rgba(255,255,255,.16);
+  }
+  .hero-meta-item label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,.46);
+    margin-bottom: 4px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .hero-meta-item span { font-size: 14px; font-weight: 500; color: #fff; }
+
+  /* ── NAV ──────────────────────────────────────────── */
+  .sticky-nav {
+    background: var(--ink);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 0 40px;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .sticky-nav ul { display: flex; list-style: none; }
+  .sticky-nav ul li a {
+    display: inline-block;
+    padding: 14px 16px;
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,.5);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: color .2s, border-color .2s;
+  }
+  .sticky-nav ul li a:hover { color: #fff; border-bottom-color: var(--accent-2); }
+
+  /* ── LAYOUT ───────────────────────────────────────── */
+  .container { max-width: 920px; margin: 0 auto; padding: 0 40px; }
+  section { padding: 56px 0; border-bottom: 1px solid var(--rule); }
+  section:last-of-type { border-bottom: none; }
+
+  .section-eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    margin-bottom: 10px;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 24px;
+    line-height: 1.2;
+  }
+  p { margin-bottom: 14px; color: var(--ink-mid); }
+
+  /* ── INFO GRID ────────────────────────────────────── */
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 24px;
+  }
+  .info-cell { background: var(--white); padding: 18px 22px; }
+  .info-cell label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    font-family: 'JetBrains Mono', monospace;
+    margin-bottom: 5px;
+  }
+  .info-cell span { font-size: 14px; font-weight: 600; color: var(--ink); }
+
+  /* ── EXTERNAL EXPOSURE PILLS ──────────────────────── */
+  .exposure-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin-top: 20px;
+  }
+  .exp-card {
+    background: var(--white);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    padding: 18px 20px;
+  }
+  .exp-card .dir {
+    font-size: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 6px;
+  }
+  .exp-card .desc { font-size: 13.5px; color: var(--ink-mid); margin: 0; }
+  .exp-pill {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 2px 9px;
+    border-radius: 2px;
+    font-size: 10.5px;
+    font-weight: 600;
+    font-family: 'JetBrains Mono', monospace;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+  }
+  .pill-high { background: var(--high-bg); color: var(--high); }
+  .pill-med  { background: var(--med-bg);  color: var(--med); }
+  .pill-low  { background: var(--low-bg);  color: var(--low); }
+
+  /* ── INTERNAL RISK CARDS ──────────────────────────── */
+  .risk-grid { display: grid; gap: 14px; margin-top: 8px; }
+  .risk-card {
+    background: var(--white);
+    border-left: 4px solid var(--rule);
+    border-radius: 0 4px 4px 0;
+    padding: 18px 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+  }
+  .risk-card.high { border-left-color: var(--high); }
+  .risk-card.med  { border-left-color: var(--med); }
+  .risk-card.low  { border-left-color: var(--low); }
+
+  .risk-badge {
+    flex-shrink: 0;
+    padding: 3px 9px;
+    border-radius: 3px;
+    font-size: 10.5px;
+    font-weight: 600;
+    font-family: 'JetBrains Mono', monospace;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+  .risk-card.high .risk-badge { background: var(--high-bg); color: var(--high); }
+  .risk-card.med  .risk-badge { background: var(--med-bg);  color: var(--med); }
+  .risk-card.low  .risk-badge { background: var(--low-bg);  color: var(--low); }
+
+  .risk-card-body h3 { font-size: 14.5px; font-weight: 600; color: var(--ink); margin-bottom: 5px; }
+  .risk-card-body p  { font-size: 13.5px; margin-bottom: 0; color: var(--ink-mid); }
+
+  /* ── FIRE TABLE ───────────────────────────────────── */
+  .fire-ext-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 16px; }
+  .fire-ext-table th {
+    background: var(--ink);
+    color: #fff;
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 10.5px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500;
+  }
+  .fire-ext-table td { padding: 10px 14px; border-bottom: 1px solid var(--rule-light); vertical-align: middle; }
+  .fire-ext-table tr:last-child td { border-bottom: none; }
+  .fire-ext-table tr:nth-child(even) td { background: var(--paper); }
+  .type-abc { display:inline-block; background:#dbeafe; color:#1e40af; padding:1px 7px; border-radius:2px; font-size:10.5px; font-weight:600; font-family:'JetBrains Mono',monospace; }
+  .type-co2 { display:inline-block; background:#fce7f3; color:#9d174d; padding:1px 7px; border-radius:2px; font-size:10.5px; font-weight:600; font-family:'JetBrains Mono',monospace; }
+  .missing  { color: var(--high); font-style: italic; font-size: 12px; }
+
+  /* ── ALARM / SYSTEM CARDS ─────────────────────────── */
+  .sys-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 16px; }
+  .sys-card { background: var(--white); border: 1px solid var(--rule); border-radius: 4px; padding: 22px; }
+  .sys-icon { font-size: 26px; margin-bottom: 10px; }
+  .sys-card h3 { font-size: 14.5px; font-weight: 600; margin-bottom: 7px; color: var(--ink); }
+  .sys-card p  { font-size: 13px; color: var(--ink-mid); margin: 0; }
+  .sys-status {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 10.5px; font-weight: 600;
+    font-family: 'JetBrains Mono', monospace;
+    text-transform: uppercase; letter-spacing: .06em;
+    padding: 3px 9px; border-radius: 2px;
+  }
+  .ok   { background: var(--low-bg);  color: var(--low); }
+  .warn { background: var(--med-bg);  color: var(--med); }
+  .crit { background: var(--high-bg); color: var(--high); }
+
+  /* ── RECOMMENDATIONS TABLE ────────────────────────── */
+  .rec-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 24px; }
+  .rec-table th {
+    background: var(--ink); color: #fff;
+    text-align: left; padding: 12px 16px;
+    font-size: 10.5px; letter-spacing: .08em;
+    text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; font-weight: 500;
+  }
+  .rec-table td { padding: 14px 16px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  .rec-table tr:last-child td { border-bottom: none; }
+  .rec-table tr:nth-child(even) td { background: var(--paper); }
+  .rec-ref { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent); font-weight: 500; white-space: nowrap; }
+  .badge-new { display:inline-block; padding:2px 8px; border-radius:2px; font-size:10px; font-weight:600; font-family:'JetBrains Mono',monospace; text-transform:uppercase; letter-spacing:.05em; background:#dbeafe; color:#1e40af; }
+
+  /* ── REPLY SECTION ────────────────────────────────── */
+  .reply-section { background: var(--ink); color: #fff; padding: 64px 0; }
+  .reply-section .section-eyebrow { color: var(--accent-2); }
+  .reply-section .section-title   { color: #fff; }
+  .reply-section p { color: rgba(255,255,255,.62); }
+
+  .reply-intro {
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 4px;
+    padding: 18px 22px;
+    margin-bottom: 30px;
+    font-size: 13.5px;
+    color: rgba(255,255,255,.72);
+    line-height: 1.65;
+  }
+
+  .reply-table-wrap { overflow-x: auto; margin-bottom: 40px; }
+  .reply-table {
+    width: 100%; border-collapse: collapse;
+    font-size: 13.5px; min-width: 700px;
+  }
+  .reply-table th {
+    background: rgba(255,255,255,.1); color: rgba(255,255,255,.78);
+    padding: 12px 14px; text-align: left;
+    font-size: 10.5px; letter-spacing: .1em;
+    text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace; font-weight: 500;
+    border-bottom: 1px solid rgba(255,255,255,.14);
+  }
+  .reply-table td { padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,.08); vertical-align: top; color: rgba(255,255,255,.84); }
+  .reply-table tr:last-child td { border-bottom: none; }
+  .reply-table td:first-child { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent-3); white-space: nowrap; }
+
+  .reply-input {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 3px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    padding: 8px 10px;
+    width: 100%;
+    min-height: 70px;
+    resize: vertical;
+    transition: border-color .2s;
+  }
+  .reply-input:focus { outline: none; border-color: var(--accent-2); background: rgba(255,255,255,.12); }
+  .reply-input::placeholder { color: rgba(255,255,255,.28); }
+  select.reply-input { min-height: unset; height: 36px; cursor: pointer; }
+
+  /* Sign grid */
+  .sign-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 24px;
+    margin: 40px 0 32px;
+  }
+  .sign-field label {
+    display: block;
+    font-size: 10px; letter-spacing: .14em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,.42);
+    font-family: 'JetBrains Mono', monospace;
+    margin-bottom: 8px;
+  }
+  .sign-field input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,.28);
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    padding: 6px 0;
+    transition: border-color .2s;
+  }
+  .sign-field input:focus { outline: none; border-bottom-color: var(--accent-2); }
+  .sign-field input::placeholder { color: rgba(255,255,255,.2); }
+  .sign-box {
+    border: 1px dashed rgba(255,255,255,.2);
+    border-radius: 4px;
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    color: rgba(255,255,255,.2);
+    font-size: 11.5px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* Buttons */
+  .btn-row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 28px; border-radius: 3px;
+    font-size: 14px; font-weight: 600;
+    cursor: pointer; border: none;
+    text-decoration: none;
+    transition: opacity .2s, transform .1s;
+    font-family: 'Inter', sans-serif;
+  }
+  .btn:active { transform: scale(.98); }
+  .btn:hover  { opacity: .87; }
+  .btn-wa     { background: #25D366; color: #fff; }
+  .btn-print  { background: rgba(255,255,255,.1); color: #fff; border: 1px solid rgba(255,255,255,.2); }
+
+  /* Footer */
+  .footer {
+    background: var(--ink);
+    border-top: 1px solid rgba(255,255,255,.07);
+    padding: 26px 40px;
+    text-align: center;
+    font-size: 11.5px;
+    color: rgba(255,255,255,.32);
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* generator summary callout */
+  .callout {
+    background: var(--white);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--accent-2);
+    border-radius: 0 4px 4px 0;
+    padding: 18px 22px;
+    margin-top: 20px;
+  }
+  .callout h4 { font-size: 13.5px; font-weight: 600; margin-bottom: 8px; color: var(--ink); }
+  .callout ul { padding-left: 18px; }
+  .callout ul li { font-size: 13px; color: var(--ink-mid); margin-bottom: 4px; }
+
+  /* Print */
+  @media print {
+    .sticky-nav, .btn-row { display: none; }
+    body { font-size: 12px; }
+    .hero { background: var(--accent) !important; print-color-adjust: exact; }
+    .reply-section { background: #f0f0f0 !important; color: #000 !important; print-color-adjust: exact; }
+    .reply-section .section-title { color: #000 !important; }
+    .reply-input { background: #fff !important; color: #000 !important; border: 1px solid #aaa !important; }
+    .sign-field input { color: #000 !important; border-bottom-color: #333 !important; }
+  }
+
+  @media (max-width: 600px) {
+    .container { padding: 0 20px; }
+    .hero { padding: 40px 20px; }
+    .sticky-nav { padding: 0 12px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════ HERO ══════════════════ -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">KRM / SR / 2605-43</div>
+    <h1>Safety Survey Report<br><em>See Hua Daily News</em></h1>
+    <p class="hero-sub">A comprehensive risk evaluation of the See Hua Daily News Sdn Bhd printing facility at Lot 1125, Section 66, Jalan Kemajuan, Pending Industrial Estate, Kuching — prepared by KTS Risk Management Sdn Bhd.</p>
+    <div class="hero-meta">
+      <div class="hero-meta-item"><label>Survey Date</label><span>13 May 2026</span></div>
+      <div class="hero-meta-item"><label>Surveyed By</label><span>Jeffry Anthony &amp; Arthur Isaac Moses</span></div>
+      <div class="hero-meta-item"><label>Contact Person</label><span>En Mohd Mazlan Abdullah</span></div>
+      <div class="hero-meta-item"><label>Workforce</label><span>~30 persons</span></div>
+      <div class="hero-meta-item"><label>Publications</label><span>See Hua Daily News, Borneo Post, Utusan Borneo</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════ NAV ══════════════════ -->
+<nav class="sticky-nav">
+  <ul>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#exposures">Exposures</a></li>
+    <li><a href="#internal">Internal Areas</a></li>
+    <li><a href="#osh">OSH</a></li>
+    <li><a href="#fire">Fire Systems</a></li>
+    <li><a href="#generator">Generator</a></li>
+    <li><a href="#housekeeping">Housekeeping</a></li>
+    <li><a href="#security">Security</a></li>
+    <li><a href="#recommendations">Recommendations</a></li>
+    <li><a href="#reply">Stakeholder Reply</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════════════ OVERVIEW ══════════════════ -->
+<section id="overview">
+  <div class="container">
+    <div class="section-eyebrow">01 — Overview</div>
+    <h2 class="section-title">Property &amp; General Information</h2>
+    <p>A safety survey of See Hua Daily News Sdn Bhd was carried out on 13 May 2026 by Mr Jeffry Anthony and Mr Arthur Isaac Moses of KTS Risk Management Sdn Bhd. En Mohd Mazlan Abdullah and his assistant served as primary contacts, while Mr Ngu Leong Chie was away at the time. Briefing sessions were held before and after the inspection to discuss the current status of the property, approximately one year after the previous survey.</p>
+    <p>The company publishes three daily newspapers — <em>See Hua Daily News</em>, <em>Borneo Post</em>, and <em>Utusan Borneo</em>. Currently only one news printing line is in active operation. The second printing line is intact but idle due to reduced print volumes, and the commercial printing line has been out of operation for approximately five years.</p>
+
+    <div class="info-grid">
+      <div class="info-cell"><label>Report Reference</label><span>KRM/SR/2605-43</span></div>
+      <div class="info-cell"><label>Location</label><span>Lot 1125, Sec 66, Jln Kemajuan, Pending</span></div>
+      <div class="info-cell"><label>Distance to City</label><span>~10 minutes</span></div>
+      <div class="info-cell"><label>Nearest BOMBA</label><span>&lt;10 min response time</span></div>
+      <div class="info-cell"><label>Nearest Police</label><span>Bintawa (under 1 km)</span></div>
+      <div class="info-cell"><label>Active Print Lines</label><span>1 of 3</span></div>
+    </div>
+
+    <p style="margin-top:22px;">Distributed to: <strong>Dato (Dr.) Henry Lau</strong>, <strong>Mdm Phyllis Wong</strong>, <strong>Mr. Ngu Leong Che</strong>, <strong>Mr. Mohd Mazlan Abdullah</strong>, <strong>Mr. Wong Kee Choon</strong>.</p>
+  </div>
+</section>
+
+<!-- ══════════════════ EXPOSURES ══════════════════ -->
+<section id="exposures">
+  <div class="container">
+    <div class="section-eyebrow">02 — External Exposure</div>
+    <h2 class="section-title">Surrounding Fire &amp; Liability Exposure</h2>
+    <p>The premises are flanked by occupancies presenting varying degrees of external fire and liability exposure. The surrounding profile is predominantly industrial, with one high-rated neighbour of note.</p>
+
+    <div class="exposure-grid">
+      <div class="exp-card">
+        <div class="dir">North / North-West</div>
+        <p class="desc">Aik Beng Oil Mill Sdn Bhd — industrial warehouse and light manufacturing cluster. The oil mill constitutes the most significant external fire exposure.</p>
+        <span class="exp-pill pill-high">High Exposure</span>
+      </div>
+      <div class="exp-card">
+        <div class="dir">North-East</div>
+        <p class="desc">Commercial or light industrial occupancy presenting a meaningful external fire hazard to the facility.</p>
+        <span class="exp-pill pill-med">Moderate–High</span>
+      </div>
+      <div class="exp-card">
+        <div class="dir">West / South-West</div>
+        <p class="desc">Mixed cluster of older industrial and workshop-type structures completing the surrounding exposure profile.</p>
+        <span class="exp-pill pill-med">Moderate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ INTERNAL AREAS ══════════════════ -->
+<section id="internal">
+  <div class="container">
+    <div class="section-eyebrow">03 — Internal Exposures</div>
+    <h2 class="section-title">Area-by-Area Risk Assessment</h2>
+    <p>Each area within the facility was assessed and assigned a fire potential/exposure rating based on conditions observed at the time of the survey.</p>
+
+    <div class="risk-grid">
+      <div class="risk-card low">
+        <div class="risk-badge">Low</div>
+        <div class="risk-card-body">
+          <h3>6.1 — Surrounding Passageways</h3>
+          <p>Access roads are wide enough for emergency vehicles. Compound is open and uncluttered. No build-up of combustible materials in external passageways. Good accessibility for BOMBA.</p>
+        </div>
+      </div>
+
+      <div class="risk-card low">
+        <div class="risk-badge">Low</div>
+        <div class="risk-card-body">
+          <h3>6.2 — Office</h3>
+          <p>Office areas are in good order with functional layout. Located close to printing and production areas, creating some cross-exposure risk. Only one fire extinguisher at the main door observed — no visible fire detection or suppression devices inside the office. Separation between office and industrial sections is noted as well-defined.</p>
+        </div>
+      </div>
+
+      <div class="risk-card high">
+        <div class="risk-badge">High</div>
+        <div class="risk-card-body">
+          <h3>6.3 — Printing Lines</h3>
+          <p>Main operational risk on site. Long rows of machinery with inks, solvents, and other flammable materials. Floor markings indicate some housekeeping discipline, but the open mix of electrical cabling and combustibles means fire could spread rapidly once ignited.</p>
+        </div>
+      </div>
+
+      <div class="risk-card med">
+        <div class="risk-badge">Medium</div>
+        <div class="risk-card-body">
+          <h3>6.4 — Offset Section</h3>
+          <p>Cluttered workbenches and equipment in close proximity. Offset processes use inks and cleaning solvents — both flammable. Narrow aisle spacing and dense material arrangement compound the risk. Warrants close attention during fire safety audits.</p>
+        </div>
+      </div>
+
+      <div class="risk-card med">
+        <div class="risk-badge">Medium</div>
+        <div class="risk-card-body">
+          <h3>6.5 — Material Store</h3>
+          <p>Large number of Shell Tellus hydraulic oil drums stored in rows. Drums are orderly and systematically arranged (positive). Flash point 180–220°C — won't ignite at ambient temps but can under the right conditions. Requires adequate ventilation, spill containment, and clear hazard signage.</p>
+        </div>
+      </div>
+
+      <div class="risk-card high">
+        <div class="risk-badge">High</div>
+        <div class="risk-card-body">
+          <h3>6.6 — Paper Bale Store</h3>
+          <p>Highest fire risk area on the entire premises. Paper bales stacked directly on the floor across a wide area. A fire here could become severe, long-lasting, and extremely difficult to control — worst-case scenario is total building loss. Note: volume of bales at survey time was relatively low, somewhat reducing immediate risk.</p>
+        </div>
+      </div>
+
+      <div class="risk-card high">
+        <div class="risk-badge">High</div>
+        <div class="risk-card-body">
+          <h3>6.7 — Mini Workshop</h3>
+          <p>Mechanical work activities conducted alongside stored hydraulic oil drums. Small and enclosed space — heat and fumes can build up quickly. Significant ignition risk despite the workshop serving only a maintenance support role.</p>
+        </div>
+      </div>
+
+      <div class="risk-card low">
+        <div class="risk-badge">Low–Med</div>
+        <div class="risk-card-body">
+          <h3>6.8 — Upper Floors</h3>
+          <p>Used mainly for storage — metal shelving, cabinets, old documents. Not heavily loaded, which is positive. Risk of gradual accumulation of materials over time. Emergency evacuation routes from upper floors must be clearly addressed in the Emergency Response Plan.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ OSH ══════════════════ -->
+<section id="osh">
+  <div class="container">
+    <div class="section-eyebrow">04 — OSH Management</div>
+    <h2 class="section-title">Occupational Safety &amp; Health Programme</h2>
+    <p>The organisation has established a Safety and Health Committee, carried out inspections of fire protection systems, checked portable extinguishers, reviewed generator readiness, and assessed compound conditions. The OSH Committee meeting held on <strong>10 April 2026</strong> confirmed the appointment of Mr Mohd Mazlan Bin Abdullah as Safety and Health Officer, assisted by Mr Douglas Alex.</p>
+    <p>While the meeting reflected continuity in leadership and accountability, discussion was largely limited to officer appointments and equipment condition. Future meetings should adopt a broader agenda to strengthen proactive risk management across the site.</p>
+
+    <div class="info-grid" style="margin-top:20px;">
+      <div class="info-cell"><label>SHO</label><span>Mohd Mazlan Bin Abdullah</span></div>
+      <div class="info-cell"><label>Assistant SHO</label><span>Douglas Alex</span></div>
+      <div class="info-cell"><label>S&H Secretary</label><span>Fabian Ak Juran</span></div>
+      <div class="info-cell"><label>Employee Rep</label><span>Wong Liong Hin</span></div>
+      <div class="info-cell"><label>S&H Co-ordinator</label><span>Ling Liong Guong</span></div>
+      <div class="info-cell"><label>Last Meeting</label><span>10 April 2026</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FIRE SYSTEMS ══════════════════ -->
+<section id="fire">
+  <div class="container">
+    <div class="section-eyebrow">05 — Fire Protection Systems</div>
+    <h2 class="section-title">Firefighting Infrastructure</h2>
+    <p>The facility operates an integrated fire protection system including private firewater pumps, public hydrants, hose reels, and portable extinguishers. Pumps and tanks are operational; the fire alarm panel has critical faults requiring urgent attention.</p>
+
+    <div class="sys-grid">
+      <div class="sys-card">
+        <div class="sys-icon">🚒</div>
+        <h3>Fire Pumps</h3>
+        <p>Electric and diesel pump systems confirmed in good working order during testing. Firewater pumps on top floor; diesel/electric pumps on 3rd floor drawing from a 24,000-gallon tank. Signals linked to MAFP at reception. <strong>Note:</strong> booster pump signals not detected at main panel.</p>
+        <span class="sys-status warn">Signal Issue</span>
+      </div>
+
+      <div class="sys-card">
+        <div class="sys-icon">🔥</div>
+        <h3>Public Hydrants</h3>
+        <p>Two public hydrants positioned approximately 6 feet from the building — one at the front, one at the left wing. Readily accessible water sources for firefighting operations.</p>
+        <span class="sys-status ok">Operational</span>
+      </div>
+
+      <div class="sys-card">
+        <div class="sys-icon">🌊</div>
+        <h3>Hose Reels (HR 1–11)</h3>
+        <p>All 11 hose reels physically operational. However, some rubber hoses and joints show signs of wear and require replacement. Some zones show no indication on the fire alarm system — a notable shortcoming.</p>
+        <span class="sys-status warn">Wear Noted</span>
+      </div>
+
+      <div class="sys-card">
+        <div class="sys-icon">🔔</div>
+        <h3>Fire Alarm Panel (MAFP)</h3>
+        <p>Zone 3: no fault indication displayed. Zone 4: blank. Zone 7: lobby panel has been faulty for an extended period — management is aware but issue unresolved. Alarm signal integrity is compromised across multiple zones.</p>
+        <span class="sys-status crit">Faulty — Urgent</span>
+      </div>
+
+      <div class="sys-card">
+        <div class="sys-icon">💧</div>
+        <h3>Firewater Tanks</h3>
+        <p>Water level, supply valves, ball valves, drain pipes, corrosion, and paintwork all inspected and found in good condition. No issues noted.</p>
+        <span class="sys-status ok">Good Condition</span>
+      </div>
+    </div>
+
+    <!-- Extinguisher Table -->
+    <h3 style="font-size:16px; font-weight:600; margin: 36px 0 4px; color:var(--ink);">8.3 — Fire Extinguisher Register</h3>
+    <p style="margin-bottom:0; font-size:13.5px;">21 units recorded. Main expiry cluster: <strong>2 December 2026</strong>. 2 units (Canteen, Waste Cage) have missing serial numbers and expiry records.</p>
+
+    <div class="reply-table-wrap" style="margin-top:16px; margin-bottom:0;">
+      <table class="fire-ext-table">
+        <thead>
+          <tr>
+            <th>Location</th>
+            <th>Serial No.</th>
+            <th>Expiry Date</th>
+            <th>Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Admin</td><td>5799</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Guard House</td><td>6141</td><td>2/12/2026</td><td><span class="type-co2">CO₂</span></td></tr>
+          <tr><td>Store</td><td>5183</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Store</td><td>5226</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Store</td><td>5189</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Newspaper Printing</td><td>5217</td><td>7/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Printing (unspecified)</td><td>5106</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Commercial Printing</td><td>5187</td><td>2/12/2026</td><td><span class="type-co2">CO₂</span></td></tr>
+          <tr><td>Printing (unspecified)</td><td>5188</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>C.T.P Room</td><td>0932</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Printing (unspecified)</td><td>6123</td><td>2/12/2026</td><td><span class="type-co2">CO₂</span></td></tr>
+          <tr><td>Offset</td><td>5427</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Printing (unspecified)</td><td>5151</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>1st Floor</td><td>5162</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>2nd Floor</td><td>5539</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>3rd Floor</td><td>5141</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Canteen</td><td class="missing">— Missing —</td><td class="missing">— Missing —</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>MSB Room</td><td>5392</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Printing (unspecified)</td><td>5115</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Waste Cage</td><td class="missing">— Missing —</td><td class="missing">— Missing —</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>News Printing</td><td>5174</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+          <tr><td>Store</td><td>5186</td><td>2/12/2026</td><td><span class="type-abc">ABC</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ GENERATOR ══════════════════ -->
+<section id="generator">
+  <div class="container">
+    <div class="section-eyebrow">06 — Standby Generator</div>
+    <h2 class="section-title">Generator Set Inspection Summary</h2>
+    <p>Weekly checks are being carried out consistently, with all critical items passing. Preventive maintenance at the 6-month and yearly intervals is partially completed. One gap identified.</p>
+
+    <div class="callout">
+      <h4>✅ All Weekly Checks Passed</h4>
+      <ul>
+        <li>Air intake, cooling leaks, oil level, fuel leaks — all clear</li>
+        <li>No leaks detected across air, cooling, lubrication, and fuel systems</li>
+        <li>Coolant level, belt condition, fuel lines and transfer pump in good order</li>
+      </ul>
+    </div>
+
+    <div class="callout" style="border-left-color: var(--med); margin-top:14px;">
+      <h4>⚠️ Pending Items</h4>
+      <ul>
+        <li>Fuel filter — <strong>not yet changed</strong> (6-month check outstanding)</li>
+        <li>Fuel screen cleaning — not yet done (6-month check)</li>
+        <li>Air cleaner element — not serviced (6-month check)</li>
+        <li>Engine oil change and cooling system cleaning — not yet done (yearly check)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ HOUSEKEEPING ══════════════════ -->
+<section id="housekeeping">
+  <div class="container">
+    <div class="section-eyebrow">07 — Housekeeping</div>
+    <h2 class="section-title">General Housekeeping Standards</h2>
+    <p>Housekeeping standards vary significantly across the facility. Office and upper floors are well-maintained with clear floor surfaces and organised furnishings. The Offset area is tidy with organised workstations.</p>
+    <p>In contrast, industrial and storage sections — printing lines, material store, and mini workshop — are functional but show room for improvement. Floor staining, scattered debris, moisture, and cluttered secondary material zones are noted. Clear pathways need more consistent attention. Surrounding passageways are free from major obstructions, though normal weathering and some water pooling are observed externally.</p>
+  </div>
+</section>
+
+<!-- ══════════════════ SECURITY ══════════════════ -->
+<section id="security">
+  <div class="container">
+    <div class="section-eyebrow">08 — Security</div>
+    <h2 class="section-title">Security &amp; Perimeter</h2>
+    <p>The facility is fully fenced with two gates. Four security guards operate in three rotating shifts, with two on duty during the night shift (2300–0700). Entry requires a security check at the main gate. CCTV cameras are installed with footage stored in the manager's office. The chain-link fencing on the right side has been cleared of vegetation. Upper floor rooms are kept locked to prevent unauthorised access.</p>
+  </div>
+</section>
+
+<!-- ══════════════════ RECOMMENDATIONS ══════════════════ -->
+<section id="recommendations">
+  <div class="container">
+    <div class="section-eyebrow">09 — Recommendations</div>
+    <h2 class="section-title">New Recommendations</h2>
+    <p>The following six recommendations were raised following the survey on 13 May 2026. All are classified as new items for this cycle.</p>
+
+    <div class="reply-table-wrap" style="margin-bottom:0;">
+      <table class="rec-table">
+        <thead>
+          <tr>
+            <th>Ref</th>
+            <th>Status</th>
+            <th>Subject</th>
+            <th>Summary</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="rec-ref">26.05.01</td>
+            <td><span class="badge-new">New</span></td>
+            <td>Material Store — Hydraulic Oil Drums</td>
+            <td>Keep barrels on pallets and ensure stable stacking. Maintain clear walkways for ventilation and emergency egress. Segregate flammables from ignition sources. Conduct daily checks for leaks, damaged containers, and leaning stacks.</td>
+          </tr>
+          <tr>
+            <td class="rec-ref">26.05.02</td>
+            <td><span class="badge-new">New</span></td>
+            <td>Fire Alarm &amp; Signal Reliability</td>
+            <td>Recalibrate main alarm panel and repair faulty Zone 3 and Zone 7 displays. Fix the long-standing lobby panel fault. Restore booster pump signal detection at the main panel. Early warning capability must be fully restored without delay.</td>
+          </tr>
+          <tr>
+            <td class="rec-ref">26.05.03</td>
+            <td><span class="badge-new">New</span></td>
+            <td>Paper Bale Store — Fire Risk Management</td>
+            <td>Move bales off the floor onto pallets. Organise into smaller, separated stacks with clear aisles between them to limit fire spread and aid stock management.</td>
+          </tr>
+          <tr>
+            <td class="rec-ref">26.05.04</td>
+            <td><span class="badge-new">New</span></td>
+            <td>Mini Workshop — Chemical &amp; Hot Work Safety</td>
+            <td>Segregate hydraulic oil drum storage from the work area. Ensure adequate ventilation. Label all drums with proper hazard signage. Implement a hot work permit-to-work system for any heat or spark-generating activities in the workshop.</td>
+          </tr>
+          <tr>
+            <td class="rec-ref">26.05.05</td>
+            <td><span class="badge-new">New</span></td>
+            <td>Fire Protection Equipment Maintenance</td>
+            <td>Replace worn rubber hoses and joints on hose reels. Complete the extinguisher records for Canteen and Waste Cage (missing serial numbers and expiry dates). Conduct a site-wide walk-through to confirm every location has its assigned, up-to-date extinguisher. Maintain a complete equipment log.</td>
+          </tr>
+          <tr>
+            <td class="rec-ref">26.05.06</td>
+            <td><span class="badge-new">New</span></td>
+            <td>Production Area — General Housekeeping</td>
+            <td>Establish a regular deep-cleaning schedule for production and storage floors. Enforce floor marking disciplines for storage zones. Keep emergency exit routes clear and unobstructed at all times.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ REPLY FORM ══════════════════ -->
+<section id="reply" class="reply-section">
+  <div class="container">
+    <div class="section-eyebrow">10 — Stakeholder Response</div>
+    <h2 class="section-title">Compliance Reply Form</h2>
+    <p>Stakeholders are requested to indicate their response to each recommendation, provide a target completion date, and sign off below. Once completed, dispatch via WhatsApp to the KTS Risk Management team.</p>
+
+    <div class="reply-intro">
+      📋 <strong>Instructions:</strong> For each recommendation, select your compliance status and provide a brief action plan or remarks. Sign and date in the fields below, then tap <em>Send via WhatsApp</em> to submit your responses to KTS Risk Management.
+    </div>
+
+    <div class="reply-table-wrap">
+      <table class="reply-table" id="replyTable">
+        <thead>
+          <tr>
+            <th>Ref</th>
+            <th>Recommendation</th>
+            <th style="min-width:155px">Status</th>
+            <th style="min-width:220px">Action Plan / Remarks</th>
+            <th style="min-width:135px">Target Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>26.05.01</td>
+            <td>Material Store — Hydraulic Oil Drum Management</td>
+            <td>
+              <select class="reply-input" id="s_01">
+                <option value="">— Select —</option>
+                <option>Accepted — In Progress</option>
+                <option>Accepted — Planned</option>
+                <option>Completed</option>
+                <option>Under Review</option>
+                <option>Noted — No Action Required</option>
+              </select>
+            </td>
+            <td><textarea class="reply-input" id="r_01" placeholder="Describe planned action..."></textarea></td>
+            <td><input type="date" class="reply-input" id="d_01" style="min-height:unset;height:36px;"></td>
+          </tr>
+          <tr>
+            <td>26.05.02</td>
+            <td>Fire Alarm &amp; Signal Reliability</td>
+            <td>
+              <select class="reply-input" id="s_02">
+                <option value="">— Select —</option>
+                <option>Accepted — In Progress</option>
+                <option>Accepted — Planned</option>
+                <option>Completed</option>
+                <option>Under Review</option>
+                <option>Noted — No Action Required</option>
+              </select>
+            </td>
+            <td><textarea class="reply-input" id="r_02" placeholder="Describe planned action..."></textarea></td>
+            <td><input type="date" class="reply-input" id="d_02" style="min-height:unset;height:36px;"></td>
+          </tr>
+          <tr>
+            <td>26.05.03</td>
+            <td>Paper Bale Store — Fire Risk Management</td>
+            <td>
+              <select class="reply-input" id="s_03">
+                <option value="">— Select —</option>
+                <option>Accepted — In Progress</option>
+                <option>Accepted — Planned</option>
+                <option>Completed</option>
+                <option>Under Review</option>
+                <option>Noted — No Action Required</option>
+              </select>
+            </td>
+            <td><textarea class="reply-input" id="r_03" placeholder="Describe planned action..."></textarea></td>
+            <td><input type="date" class="reply-input" id="d_03" style="min-height:unset;height:36px;"></td>
+          </tr>
+          <tr>
+            <td>26.05.04</td>
+            <td>Mini Workshop — Chemical &amp; Hot Work Safety</td>
+            <td>
+              <select class="reply-input" id="s_04">
+                <option value="">— Select —</option>
+                <option>Accepted — In Progress</option>
+                <option>Accepted — Planned</option>
+                <option>Completed</option>
+                <option>Under Review</option>
+                <option>Noted — No Action Required</option>
+              </select>
+            </td>
+            <td><textarea class="reply-input" id="r_04" placeholder="Describe planned action..."></textarea></td>
+            <td><input type="date" class="reply-input" id="d_04" style="min-height:unset;height:36px;"></td>
+          </tr>
+          <tr>
+            <td>26.05.05</td>
+            <td>Fire Protection Equipment Maintenance</td>
+            <td>
+              <select class="reply-input" id="s_05">
+                <option value="">— Select —</option>
+                <option>Accepted — In Progress</option>
+                <option>Accepted — Planned</option>
+                <option>Completed</option>
+                <option>Under Review</option>
+                <option>Noted — No Action Required</option>
+              </select>
+            </td>
+            <td><textarea class="reply-input" id="r_05" placeholder="Describe planned action..."></textarea></td>
+            <td><input type="date" class="reply-input" id="d_05" style="min-height:unset;height:36px;"></td>
+          </tr>
+          <tr>
+            <td>26.05.06</td>
+            <td>Production Area — General Housekeeping</td>
+            <td>
+              <select class="reply-input" id="s_06">
+                <option value="">— Select —</option>
+                <option>Accepted — In Progress</option>
+                <option>Accepted — Planned</option>
+                <option>Completed</option>
+                <option>Under Review</option>
+                <option>Noted — No Action Required</option>
+              </select>
+            </td>
+            <td><textarea class="reply-input" id="r_06" placeholder="Describe planned action..."></textarea></td>
+            <td><input type="date" class="reply-input" id="d_06" style="min-height:unset;height:36px;"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Sign-off -->
+    <div style="border-top: 1px solid rgba(255,255,255,.14); padding-top: 36px; margin-top: 8px;">
+      <p style="font-size:13px; color:rgba(255,255,255,.5); margin-bottom:24px; letter-spacing:.02em;">
+        By signing below, the authorised representative acknowledges receipt of this report and confirms the accuracy of the compliance responses provided above.
+      </p>
+      <div class="sign-grid">
+        <div class="sign-field">
+          <label>Full Name</label>
+          <input type="text" id="sig_name" placeholder="Full name of signatory">
+        </div>
+        <div class="sign-field">
+          <label>Designation / Position</label>
+          <input type="text" id="sig_designation" placeholder="e.g. Factory Manager">
+        </div>
+        <div class="sign-field">
+          <label>Organisation</label>
+          <input type="text" id="sig_org" placeholder="See Hua Daily News Sdn Bhd">
+        </div>
+        <div class="sign-field">
+          <label>Date of Reply</label>
+          <input type="date" id="sig_date">
+        </div>
+      </div>
+      <div class="sign-grid" style="margin-top:8px;">
+        <div>
+          <label style="display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.38);font-family:'JetBrains Mono',monospace;margin-bottom:8px;">Signature</label>
+          <div class="sign-box">Sign above / attach digital signature</div>
+        </div>
+        <div>
+          <label style="display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.38);font-family:'JetBrains Mono',monospace;margin-bottom:8px;">Official Stamp (if applicable)</label>
+          <div class="sign-box">Stamp here</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="btn-row">
+      <button class="btn btn-wa" onclick="sendWhatsApp()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Send via WhatsApp
+      </button>
+      <button class="btn btn-print" onclick="window.print()">
+        🖨️ Print / Save PDF
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="footer">
+  KTS RISK MANAGEMENT SDN BHD (Company No. 290610-D) &nbsp;·&nbsp; Crown Square, Kuching &nbsp;·&nbsp; Report KRM/SR/2605-43 &nbsp;·&nbsp; Prepared by Jeffry Anthony &nbsp;·&nbsp; Checked by Wong Kee Huong
+</footer>
+
+<script>
+  function collectReplies() {
+    const recs = [
+      { ref: '26.05.01', title: 'Material Store — Hydraulic Oil Drums' },
+      { ref: '26.05.02', title: 'Fire Alarm & Signal Reliability' },
+      { ref: '26.05.03', title: 'Paper Bale Store — Fire Risk' },
+      { ref: '26.05.04', title: 'Mini Workshop — Chemical & Hot Work Safety' },
+      { ref: '26.05.05', title: 'Fire Protection Equipment Maintenance' },
+      { ref: '26.05.06', title: 'Production Area — General Housekeeping' },
+    ];
+    const keys = ['01','02','03','04','05','06'];
+
+    let lines = [];
+    lines.push('*SEE HUA DAILY NEWS — Safety Survey Reply*');
+    lines.push('*Report Ref: KRM/SR/2605-43*');
+    lines.push('*Survey Date: 13 May 2026*');
+    lines.push('─────────────────────────────');
+
+    recs.forEach((r, i) => {
+      const key = keys[i];
+      const status  = document.getElementById('s_' + key)?.value || '—';
+      const remarks = document.getElementById('r_' + key)?.value || '—';
+      const date    = document.getElementById('d_' + key)?.value || '—';
+      lines.push(`\n*${r.ref} — ${r.title}*`);
+      lines.push(`Status: ${status}`);
+      lines.push(`Remarks: ${remarks}`);
+      lines.push(`Target Date: ${date}`);
+    });
+
+    lines.push('\n─────────────────────────────');
+    lines.push('*Signed off by:*');
+    lines.push(`Name: ${document.getElementById('sig_name')?.value || '—'}`);
+    lines.push(`Designation: ${document.getElementById('sig_designation')?.value || '—'}`);
+    lines.push(`Organisation: ${document.getElementById('sig_org')?.value || '—'}`);
+    lines.push(`Date of Reply: ${document.getElementById('sig_date')?.value || '—'}`);
+
+    return lines.join('\n');
+  }
+
+  function sendWhatsApp() {
+    const msg = collectReplies();
+    const url = 'https://wa.me/60128887738?text=' + encodeURIComponent(msg);
+    window.open(url, '_blank');
+  }
+</script>
+</body>
+</html>
